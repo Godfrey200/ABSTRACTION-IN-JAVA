@@ -1,7 +1,7 @@
 package FINANCE;
 
 public class Employee extends Department{
-    private String Name;
+    private String EmployeeName;
     public String EmployeeId;
     String Role;
     final double Pay = 50;
@@ -10,7 +10,7 @@ public class Employee extends Department{
 
     public Employee(String Name, String Id, String departmentName, String departmentId, String Role, int hoursWorked) {
         super(departmentName, departmentId);
-        this.Name = Name;
+        this.EmployeeName = Name;
         this.EmployeeId = Id;
         this.Role = Role;
         this.HoursWorked = hoursWorked;
@@ -18,7 +18,7 @@ public class Employee extends Department{
 
     @Override
     public void Details() {
-        System.out.println("NAME:     " + Name);
+        System.out.println("NAME:     " + EmployeeName);
         System.out.println("ID:       " + EmployeeId);
         System.out.println("ROLE:     " + Role);
         System.out.println("---------------------");
