@@ -30,5 +30,4 @@ public class Employee extends Department{
         System.out.println("WAGE:     $ " + MonthlyWage);
         System.out.println("---------------------");
     }
-    }
 }
