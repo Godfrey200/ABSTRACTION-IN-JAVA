@@ -1,8 +1,8 @@
 package FINANCE;
 
 public class Employee extends Department{
-    String Name;
-    String EmployeeId;
+    private String Name;
+    public String EmployeeId;
     String Role;
     final double Pay = 50;
     int HoursWorked;
