@@ -5,7 +5,7 @@ public abstract class Department {
     String DepartmentId;
     String StaffName;
     int HoursWorked;
-    double Wage;
+    double MonthlyWage;
 
     public Department(String departmentName, String departmentId) {
         DepartmentName = departmentName;
