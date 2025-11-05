@@ -3,8 +3,8 @@ package FINANCE;
 public abstract class Department {
     String DepartmentName;
     String DepartmentId;
-    String Name;
-    int Hours;
+    String StaffName;
+    int HoursWorked;
     double Wage;
 
     public Department(String departmentName, String departmentId) {
