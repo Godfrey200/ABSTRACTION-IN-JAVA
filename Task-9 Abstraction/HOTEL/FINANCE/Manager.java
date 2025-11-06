@@ -4,7 +4,6 @@ public class Manager extends Department{
     private String ManagerName;
     private String ManagerId;
     int HoursWorked;
-    double Pay = 600;
 
     public Manager(String Name, String departmentName, String departmentId, String Id, int hours) {
         super(departmentName, departmentId);
